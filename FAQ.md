@@ -114,7 +114,7 @@ http://localhost:8080/quartzweb 输入用户名:username,密码：password进入
 
         <servlet>
             <servlet-name>quartzweb</servlet-name>
-            <servlet-class>com.github.quartzweb.http.QuartzWebUIServlet</servlet-class>
+            <servlet-class>com.github.quartzweb.http.QuartzWebServlet</servlet-class>
             <!--配置HTML页面地址,不配置默认为/html-->
             <init-param>
                 <param-name>resourcePath</param-name>
