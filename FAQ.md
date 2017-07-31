@@ -20,10 +20,10 @@ Quartz-web是一个开源项目，源码托管在github上
 # 4. Maven地址
 
         <dependency>
-            <groupId>com.alibaba</groupId>
-            <artifactId>druid</artifactId>
+            <groupId>com.github.quartzweb</groupId>
+            <artifactId>quartz-web</artifactId>
             <version>${quartz-web.version}</version>
-        </dependency
+        </dependency>
 
 # 5. J2SE使用方式
 - 添加依赖
