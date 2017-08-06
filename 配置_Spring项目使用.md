@@ -67,7 +67,7 @@ Spring项目使用方式
             quartzManager.schedulerStart(scheduler.getSchedulerName());
         }
         
-# 3.与spring-quartz环境相结合-注册调取器仓库
+# 3.与spring-quartz环境相结合-注册调度器仓库
         <bean name="quartzScheduler"
               class="org.springframework.scheduling.quartz.SchedulerFactoryBean">
             <property name="dataSource">
@@ -102,7 +102,7 @@ Spring项目使用方式
             <property name="useDefaultQuartzBeanManager" value="false"/>
         </bean>
         
-# 4.与spring-quartz环境相结合-未注册调取器仓库
+# 4.与spring-quartz环境相结合-未注册调度器仓库
 
         <bean name="quartzScheduler"
               class="org.springframework.scheduling.quartz.SchedulerFactoryBean">
